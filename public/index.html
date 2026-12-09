@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Coupon Engine Demo</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <p class="eyebrow">ENGINEERING PROTOTYPE</p>
+      <h1>Find your best offer</h1>
+      <p class="muted">A demonstration checkout experience. Offer rules are sample data, not confirmed merchant rules.</p>
+    </header>
+
+    <section class="panel">
+      <form id="cart-form">
+        <label for="cart-total">Cart total (₹)</label>
+        <input id="cart-total" type="number" min="0" step="0.01" value="2500" required>
+        <label for="payment-method">Payment method</label>
+        <select id="payment-method">
+          <option value="PREPAID">Pay online (prepaid)</option>
+          <option value="COD">Cash on delivery</option>
+        </select>
+        <button type="submit">Find best offer</button>
+      </form>
+    </section>
+
+    <section id="result" class="panel" aria-live="polite">
+      <p class="muted">Calculate offers to see the recommendation.</p>
+    </section>
+    <footer>Demo only · No real coupon is applied and no payment is processed.</footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
