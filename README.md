@@ -13,6 +13,24 @@ A small Node.js/Express coupon recommendation prototype with a plain HTML/CSS/Ja
 - Uses integer paise for money calculations to avoid floating-point currency errors.
 - Includes unit and HTTP API tests.
 
+## Problem & Solution
+
+**Problem:** Customers may struggle to identify which available coupon gives them the best discount on their cart.
+
+**Solution:** Built an independent backend coupon recommendation engine that evaluates coupon eligibility, compares applicable discounts, and recommends the best offer through REST APIs.
+
+## Key Benefits
+- Automated coupon selection.
+- Validates coupon eligibility.
+- Recommends the best applicable discount.
+- Reduces manual coupon comparison.
+
+*An independent project inspired by e-commerce coupon selection, not an official Beyoung system.*
+
+## Frontend Preview
+
+![Beyoung Coupon Engine Frontend](src/screenshot/frontend1.png)
+
 ## Requirements
 
 - Node.js 18+
