@@ -2,7 +2,15 @@
 
 A small Node.js/Express coupon recommendation prototype with a plain HTML/CSS/JavaScript checkout interface.
 
-> **Important:** This is an independent demonstration project, not affiliated with Beyoung. The sample offer rules are illustrative and based on publicly visible promotional examples. They are not verified internal business rules. Confirm current eligibility, stacking, thresholds and terms before treating them as accurate.
+> **Important:** This is an independent demonstration project, not affiliated with Beyoung or any other application. The sample offer rules are illustrative and based on publicly visible promotional examples. They are not verified internal business rules. Confirm current eligibility, stacking, thresholds and terms before treating them as accurate.
+
+
+## Problem & Solution
+
+**Problem:** Customers may struggle to identify which available coupon gives them the best discount on their cart.
+
+**Solution:** Built an independent backend coupon recommendation engine that evaluates coupon eligibility, compares applicable discounts, and recommends the best offer through REST APIs.
+
 
 ## What it demonstrates
 
@@ -12,12 +20,6 @@ A small Node.js/Express coupon recommendation prototype with a plain HTML/CSS/Ja
 - Returns threshold nudges for currently ineligible offers.
 - Uses integer paise for money calculations to avoid floating-point currency errors.
 - Includes unit and HTTP API tests.
-
-## Problem & Solution
-
-**Problem:** Customers may struggle to identify which available coupon gives them the best discount on their cart.
-
-**Solution:** Built an independent backend coupon recommendation engine that evaluates coupon eligibility, compares applicable discounts, and recommends the best offer through REST APIs.
 
 ## Key Benefits
 - Automated coupon selection.
