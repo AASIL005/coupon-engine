@@ -1,4 +1,4 @@
-# Beyoung Coupon Engine (Demonstration)
+# Coupon Engine (Demonstration)
 
 A small Node.js/Express coupon recommendation prototype with a plain HTML/CSS/JavaScript checkout interface.
 
